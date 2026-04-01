@@ -1,0 +1,195 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "description": "藏傳佛教術語資料庫",
+    "last_updated": "2026-02-08",
+    "language": "zh_TW"
+  },
+  
+  "common_terms": {
+    "上師": {
+      "alternatives": ["喇嘛", "古魯", "根本上師", "金剛上師"],
+      "incorrect_forms": ["師父", "老師"],
+      "context": "藏傳佛教中的精神導師",
+      "related_terms": ["傳承", "灌頂", "口訣"]
+    },
+    "灌頂": {
+      "alternatives": ["授權", "加持"],
+      "incorrect_forms": ["受戒", "受洗"],
+      "context": "密宗傳授法門的儀式",
+      "related_terms": ["壇城", "本尊", "金剛乘"]
+    },
+    "本尊": {
+      "alternatives": ["依怙主", "守護尊"],
+      "incorrect_forms": ["神明", "菩薩"],
+      "context": "修行者所修持的特定佛菩薩形象",
+      "related_terms": ["觀修", "生起次第", "圓滿次第"]
+    },
+    "上樂金剛": {
+      "alternatives": ["勝樂金剛", "桑瓦度巴"],
+      "incorrect_forms": ["上樂佛", "勝樂佛"],
+      "context": "藏傳佛教無上瑜伽部本尊",
+      "related_terms": ["金剛亥母", "雙運", "大樂"]
+    },
+    "普巴金剛": {
+      "alternatives": ["金剛橛", "普巴"],
+      "incorrect_forms": ["普賢金剛", "寶部金剛"],
+      "context": "藏傳佛教事業本尊，專門降伏魔障",
+      "related_terms": ["除障", "降魔", "金剛杵"]
+    },
+    "大圓滿": {
+      "alternatives": ["阿底瑜伽", "佐欽"],
+      "incorrect_forms": ["大圓鏡智", "大圓滿法"],
+      "context": "寧瑪派最高教法",
+      "related_terms": ["明體", "本覺", "虹光身"]
+    },
+    "大手印": {
+      "alternatives": ["恰青千波", "瑪哈木德拉"],
+      "incorrect_forms": ["手印"],
+      "context": "噶舉派最高見地",
+      "related_terms": ["直指", "一味瑜伽", "俱生智"]
+    },
+    "空行母": {
+      "alternatives": ["卡卓瑪", "勇母"],
+      "incorrect_forms": ["飛天", "仙女"],
+      "context": "密宗女性護法或證悟者",
+      "related_terms": ["金剛亥母", "益喜措嘉", "智慧空行"]
+    },
+    "傳承": {
+      "alternatives": ["法脈", "傳承上師"],
+      "incorrect_forms": ["宗派", "門派"],
+      "context": "法教代代相傳的系統",
+      "related_terms": ["口訣傳承", "伏藏傳承", "淨相傳承"]
+    },
+    "三昧耶戒": {
+      "alternatives": ["誓言", "三昧耶"],
+      "incorrect_forms": ["戒律", "戒條"],
+      "context": "金剛乘修行者的誓言",
+      "related_terms": ["根本墮", "支分墮", "密乘戒"]
+    },
+    "壇城": {
+      "alternatives": ["曼陀羅", "曼達拉"],
+      "incorrect_forms": ["壇場", "道場"],
+      "context": "本尊居住的清淨宮殿",
+      "related_terms": ["本尊", "眷屬", "五方佛"]
+    },
+    "口訣": {
+      "alternatives": ["竅訣", "訣要"],
+      "incorrect_forms": ["口頭教導", "秘訣"],
+      "context": "上師親口傳授的精要教導",
+      "related_terms": ["心髓", "耳傳教授", "實修指導"]
+    },
+    "明體": {
+      "alternatives": ["明性", "明分"],
+      "incorrect_forms": ["光明", "明白"],
+      "context": "大圓滿中心性的明覺特質",
+      "related_terms": ["本覺", "立斷", "頓超"]
+    },
+    "本覺": {
+      "alternatives": ["如如", "覺性"],
+      "incorrect_forms": ["本性", "佛性"],
+      "context": "大圓滿根本義，原始覺性",
+      "related_terms": ["明體", "空體", "大圓滿"]
+    },
+    "中陰": {
+      "alternatives": ["巴多", "過渡期"],
+      "incorrect_forms": ["中間", "陰間"],
+      "context": "死後到再生之間的過渡狀態",
+      "related_terms": ["臨終中陰", "法性中陰", "投生中陰"]
+    }
+  },
+  
+  "confusing_pairs": [
+    {
+      "incorrect": "師父",
+      "correct": "上師",
+      "explanation": "藏傳佛教使用「上師」而非漢傳的「師父」"
+    },
+    {
+      "incorrect": "菩薩",
+      "correct": "本尊",
+      "explanation": "密宗修持對象稱為「本尊」，不只是「菩薩」"
+    },
+    {
+      "incorrect": "受戒",
+      "correct": "灌頂",
+      "explanation": "密宗傳法儀式是「灌頂」，不同於顯教的「受戒」"
+    },
+    {
+      "incorrect": "念經",
+      "correct": "誦咒/修法",
+      "explanation": "密宗修持稱為「修法」或「誦咒」，不只是「念經」"
+    },
+    {
+      "incorrect": "佛祖",
+      "correct": "釋迦牟尼佛/世尊",
+      "explanation": "藏傳佛教較少用「佛祖」，多用「釋迦牟尼佛」或「世尊」"
+    },
+    {
+      "incorrect": "打坐",
+      "correct": "禪修/止觀",
+      "explanation": "藏傳使用「禪修」「止觀」「觀修」等詞"
+    },
+    {
+      "incorrect": "神通",
+      "correct": "成就/悉地",
+      "explanation": "密宗稱為「成就」或「悉地」"
+    },
+    {
+      "incorrect": "魔鬼",
+      "correct": "魔障/非人",
+      "explanation": "佛教用語是「魔障」「非人」「障礙」"
+    }
+  ],
+  
+  "pronunciation_corrections": {
+    "貢噶": "不是「公嘎」",
+    "噶舉": "不是「噶舉派」（已含派別之意）",
+    "寧瑪": "不是「寧瑪派」（已含派別之意）",
+    "薩迦": "不是「薩迦派」（已含派別之意）",
+    "格魯": "不是「格魯派」（已含派別之意）",
+    "竹巴": "不是「竹巴派」（已含派別之意）"
+  },
+  
+  "context_sensitive_terms": {
+    "明": {
+      "contexts": [
+        {"meaning": "明體", "keywords": ["大圓滿", "覺性", "本覺"]},
+        {"meaning": "明分/明性", "keywords": ["心性", "空性", "智慧"]},
+        {"meaning": "明妃", "keywords": ["雙運", "空行母", "佛母"]},
+        {"meaning": "明光", "keywords": ["中陰", "死亡", "認識"]}
+      ]
+    },
+    "空": {
+      "contexts": [
+        {"meaning": "空性", "keywords": ["中觀", "般若", "無我"]},
+        {"meaning": "空體", "keywords": ["大圓滿", "心性", "本覺"]},
+        {"meaning": "空行母", "keywords": ["智慧", "護法", "加持"]}
+      ]
+    },
+    "持明": {
+      "contexts": [
+        {"meaning": "持明上師", "keywords": ["傳承", "證悟", "成就"]},
+        {"meaning": "持明者", "keywords": ["修行", "果位", "虹光身"]}
+      ]
+    }
+  },
+  
+  "honorific_titles": [
+    "仁波切",
+    "堪布",
+    "堪千",
+    "祖古",
+    "活佛",
+    "法王",
+    "尊者",
+    "大師"
+  ],
+  
+  "common_mantras": {
+    "嗡嘛呢叭咪吽": "觀音心咒",
+    "嗡阿吽班札咕嚕貝瑪悉地吽": "蓮師心咒",
+    "嗡啊吽": "三字明",
+    "嗡班札薩埵吽": "金剛薩埵心咒"
+  }
+}

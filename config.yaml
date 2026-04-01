@@ -1,0 +1,104 @@
+# 語音轉文字與校稿工具配置檔
+
+# Whisper 語音辨識設定
+whisper:
+  # 模型大小：tiny, base, small, medium, large
+  # tiny: 最快，準確度較低（約 1GB 記憶體）
+  # base: 快速，準確度中等（約 1GB 記憶體）
+  # small: 平衡速度與準確度，推薦使用（約 2GB 記憶體）
+  # medium: 準確度高，速度較慢（約 5GB 記憶體）
+  # large: 最高準確度，速度最慢（約 10GB 記憶體）
+  model_size: "small"
+  
+  # 語言設定（zh 表示中文）
+  language: "zh"
+  
+  # 任務類型：transcribe（轉錄）或 translate（翻譯成英文）
+  task: "transcribe"
+  
+  # 是否使用 GPU 加速（需安裝 CUDA）
+  use_gpu: true
+  
+  # 輸出格式
+  output_formats:
+    - "txt"    # 純文字檔
+    - "srt"    # 字幕檔（含時間戳）
+    - "vtt"    # 網頁字幕檔
+
+# 音訊預處理設定
+audio:
+  # 是否啟用降噪（需要 PyTorch 支援）
+  enable_noise_reduction: true
+  
+  # 目標取樣率（單位：Hz）
+  target_sample_rate: 16000
+  
+  # 是否進行音量正規化
+  normalize_volume: true
+  
+  # 支援的音訊格式列表
+  supported_formats:
+    - "mp3"
+    - "wav"
+    - "m4a"
+    - "flac"
+    - "ogg"
+    - "opus"
+    - "wma"
+
+# 校稿工具設定
+proofreading:
+  # 是否啟用術語資料庫檢查
+  use_term_database: true
+  
+  # 術語資料庫檔案路徑
+  term_database_path: "buddhist_terms_db.json"
+  
+  # 每次分析的文字區塊大小（單位：字數）
+  chunk_size: 200
+  
+  # 每個問題的建議數量上限
+  max_suggestions: 5
+  
+  # 信心度閾值（範圍：0-1）
+  confidence_threshold: 0.6
+  
+  # 是否啟用 Antigravity Agent 深度分析模式
+  # 設為 true 時，會在介面中提供提示訊息
+  use_agent_mode: true
+  
+  # Agent 分析輸出目錄（供未來擴充使用）
+  agent_review_dir: "outputs/agent_reviews"
+
+# 應用程式設定
+app:
+  # 應用程式標題
+  title: "藏傳佛教語音轉文字與校稿工具"
+  
+  # 上傳檔案大小限制（單位：MB）
+  max_upload_size_mb: 500
+  
+  # 目錄設定
+  upload_dir: "uploads"      # 上傳音訊暫存目錄
+  output_dir: "outputs"      # 轉錄輸出目錄
+  log_dir: "logs"            # 系統記錄目錄
+  
+  # 介面語言（繁體中文）
+  language: "zh_TW"
+  
+  # 主題配色（佛教風格）
+  theme:
+    primary_color: "#8B4513"      # 主要色：深棕色
+    background_color: "#FFF8DC"   # 背景色：米色
+    text_color: "#2C1810"         # 文字色：深棕色
+
+# 系統記錄設定
+logging:
+  # 記錄等級：DEBUG（除錯）, INFO（資訊）, WARNING（警告）, ERROR（錯誤）, CRITICAL（嚴重錯誤）
+  level: "INFO"
+  
+  # 記錄檔案名稱
+  filename: "app.log"
+  
+  # 是否同時在控制台顯示記錄
+  console_output: true

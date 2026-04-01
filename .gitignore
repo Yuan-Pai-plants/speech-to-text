@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# 環境設定（保留範例，忽略實際金鑰）
+.env
+
+# 執行日誌
+logs/
+*.log
+
+# 輸出與上傳（執行時產生，不納入版本控制）
+outputs/
+uploads/
+
+# 音訊與轉譯結果（大型媒體檔或暫時輸出）
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.flac
+*.ogg
+*.txt
+!requirements*.txt
+!*.example
+
+# 系統與編輯器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

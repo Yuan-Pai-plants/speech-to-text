@@ -1,0 +1,12 @@
+[server]
+maxUploadSize = 2000
+maxMessageSize = 2000
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#8B4513"
+backgroundColor = "#FFF8DC"
+secondaryBackgroundColor = "#F5DEB3"
+textColor = "#2C1810"
